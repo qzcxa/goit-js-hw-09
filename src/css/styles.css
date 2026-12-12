@@ -6,5 +6,72 @@
 
 body {
   margin: 0;
+  padding: 0;
   font-family: system-ui, sans-serif;
+}
+
+.gallery-image {
+  display: block;
+  width: 360px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8;
+  width: 360px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+input,
+textarea {
+  border: 1px solid #808080;
+  border-radius: 5px;
+  padding: 6px 16px;
+}
+textarea {
+  height: 80px;
+  resize: none;
+  border: 1px solid #808080;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 10px;
+  border-radius: 8px;
+  width: 95px;
+  height: 40px;
+  border: none;
+  background: #4e75ff;
+  color: #fff;
+}
+
+button:hover {
+  background: #6c8cff;
+}
+
+textarea:hover,
+textarea:active {
+  border: 1px solid #000;
+  color: #2e2f42;
 }
