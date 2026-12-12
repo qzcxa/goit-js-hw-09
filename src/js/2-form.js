@@ -18,15 +18,15 @@ if (saved) {
   form.elements.message.value = formState.message;
 }
 
-form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (formState.email === '' || formState.message === '') {
-        alert('Fill please all fields');
-        return
-    }
-    console.log(...formState);
-    localStorage.removeItem(key);
-    form.reset();
-    formState.email = '';
-    formState.message = '';
-})
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (formState.email === '' || formState.message === '') {
+    alert('Fill please all fields');
+    return;
+  }
+  console.log(...formState);
+  localStorage.removeItem(key);
+  form.reset();
+  formState.email = '';
+  formState.message = '';
+});
